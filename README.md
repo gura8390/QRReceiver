@@ -1,4 +1,4 @@
-# JPUZ · 动态二维码接收页面
+# QRReceiver · 动态二维码接收页面
 
 通过摄像头扫描屏幕上的动态二维码，收集并还原传输内容。Animated QR data transfer receiver for the browser.
 
@@ -6,15 +6,15 @@
 
 ## 使用入口
 
-打开 [在线接收页面](https://gura8390.github.io/JPUZ.GITHUB.IO/)，允许摄像头访问，将镜头对准使用兼容协议的发送端。页面提供接收结果复制与重新扫描操作。
+打开 [在线接收页面](https://gura8390.github.io/QRReceiver/)，允许摄像头访问，将镜头对准使用兼容协议的发送端。页面提供接收结果复制与重新扫描操作。
 
 电脑到手机的端到端传输，以及不同版本发送端之间的兼容性，尚待重新核验。请保留发送端原件，并使用对应协议测试。
 
 ## 本地查看
 
 ```bash
-git clone https://github.com/gura8390/JPUZ.GITHUB.IO.git
-cd JPUZ.GITHUB.IO
+git clone https://github.com/gura8390/QRReceiver.git
+cd QRReceiver
 python -m http.server 8000
 ```
 
